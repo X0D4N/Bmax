@@ -10,18 +10,18 @@
 
 # Bmax: Beyond Maximus
 
-A native Android app to run Cactus and Desert Ant mini models on your phone. Ask questions, point the camera at something, dictate anywhere you can type, and let Max tap, scroll and read the screen for you. Every model runs locally: no account, no cloud, nothing leaves the device.
+A native Android app that makes tiny single-task models from Cactus and Desert Ant ready to use on your phone. Built for developers and AI enthusiasts who want to try these models on real hardware: no account, no cloud, every model runs locally. Includes **Bmax Voice**, an offline voice keyboard (Whistle model) that works anywhere you can type, as an alternative to Wispr Flow.
 
 **Kotlin · Jetpack Compose · Cactus on-device inference**
 
-## Your phone, with an assistant inside
+## What you can do with it
 
-- **Ask Max anything.** Chat with the assistant, pick the model that fits the question, and try prompts in the Playground.
+- **Try the models directly.** Download tiny single-task text, vision, speech and utility models from the Models screen and run them in the Playground.
+- **Ask Max.** Chat with the local models and let Max tap, scroll and read the screen for you. It never types into password fields.
 - **See through the camera.** Bmax Lens describes what you're looking at with a local vision model.
-- **Voice everywhere.** A voice keyboard for any app, Quick Settings tiles, an assistant shortcut and a floating bubble, so Max is one tap away.
-- **Let Max work the screen.** On your command it can tap a button by name, type, search, scroll and read what is on screen to summarise or check it. It never types into password fields.
-- **Run flows.** Chain actions into routines and fire them with a single command.
-- **A library of local models.** Download and manage on-device text, vision, speech and utility models, and use them across the app.
+- **Type by voice, offline.** The Bmax Voice keyboard, Quick Settings tiles, an assistant shortcut and a floating bubble work in any app.
+- **Run flows.** Chain model actions into routines and fire them with a single command.
+- **Nothing leaves the device.** No account, no cloud; screen reading skips password fields entirely.
 
 ## In the app
 
