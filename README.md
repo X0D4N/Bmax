@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-main-dark.png">
-  <img src="assets/header-main-light.png" alt="Bmax" width="520">
-</picture><br>
+  <img src="assets/header-main.png" alt="Bmax" width="520"><br>
   <img src="assets/badges/version.svg" alt="version: 1.0.0">
   <img src="assets/badges/android.svg" alt="install: Android 9+">
   <img src="assets/badges/ui.svg" alt="UI: Kotlin / Compose">
