@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Bmax</string>
+    <string name="voice_label">Bmax Voice</string>
+    <string name="lens_label">Bmax Lens</string>
+    <string name="ask_label">Ask Bmax</string>
+    <string name="keyboard_label">Bmax Voice keyboard</string>
+    <string name="sheet_open_label">Analyse with Bmax</string>
+    <string name="shortcut_ask_long">Ask Bmax to do something</string>
+    <string name="shortcut_lens_long">Point the camera at something</string>
+    <string name="shortcut_voice_long">Speak and copy the text</string>
+    <string name="control_label">Bmax phone control</string>
+    <string name="control_description">Lets your Bmax voice commands go Home, go Back, close the current app, open Recents, notifications or Quick Settings, lock the screen and take screenshots. Bmax does not read what is on your screen, and nothing leaves your phone.</string>
+    <string name="jarvis_label">Max voice control</string>
+    <string name="screen_label">Bmax screen actions</string>
+    <string name="screen_description">Lets Max work inside your apps when you ask it to: tap a button by name, type, search, scroll, and read the screen so the on-device models can summarise or check it. It acts only on your voice commands, never types into password fields, and nothing it sees is stored or leaves your phone.</string>
+    <string name="sel_redact">Hide personal info</string>
+    <string name="sel_title">Summarize</string>
+    <string name="sel_max">Ask Max</string>
+</resources>

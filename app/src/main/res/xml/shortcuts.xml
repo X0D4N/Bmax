@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="ask" android:enabled="true" android:icon="@drawable/ic_shortcut_ask"
+        android:shortcutShortLabel="@string/ask_label" android:shortcutLongLabel="@string/shortcut_ask_long">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.bmax" android:targetClass="app.bmax.ui.MainActivity">
+            <extra android:name="route" android:value="ask" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="lens" android:enabled="true" android:icon="@drawable/ic_shortcut_lens"
+        android:shortcutShortLabel="@string/lens_label" android:shortcutLongLabel="@string/shortcut_lens_long">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.bmax" android:targetClass="app.bmax.ui.MainActivity">
+            <extra android:name="route" android:value="lens" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="voice" android:enabled="true" android:icon="@drawable/ic_shortcut_voice"
+        android:shortcutShortLabel="@string/voice_label" android:shortcutLongLabel="@string/shortcut_voice_long">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.bmax" android:targetClass="app.bmax.system.VoiceActivity" />
+    </shortcut>
+</shortcuts>

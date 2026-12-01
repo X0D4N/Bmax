@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bmax as the digital assistant: hold the power button and Max opens over any app. -->
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="app.bmax.system.MaxSessionService"
+    android:recognitionService="app.bmax.system.MaxRecognitionService"
+    android:settingsActivity="app.bmax.ui.MainActivity"
+    android:supportsAssist="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="false"
+    android:supportsLocalInteraction="false" />
