@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Bmax" width="520">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-main-dark.png">
+  <img src="assets/header-main-light.png" alt="Bmax" width="520">
 </picture><br>
   <img src="assets/badges/version.svg" alt="version: 1.0.0">
   <img src="assets/badges/android.svg" alt="install: Android 9+">
@@ -28,8 +28,8 @@ An on-device AI assistant for Android. Ask questions, point the camera at someth
 <p align="center">
   <img src="assets/ask.jpg" alt="Ask Bmax" width="18%">
   <img src="assets/models.jpg" alt="On-device model library" width="18%">
-  <img src="assets/flows.jpg" alt="Flows" width="18%">
-  <img src="assets/flow-detail.jpg" alt="Flow steps" width="18%">
+  <img src="assets/flows-nobar.jpg" alt="Flows" width="18%">
+  <img src="assets/flow-detail-nobar.jpg" alt="Flow steps" width="18%">
   <img src="assets/anywhere.jpg" alt="Bmax Anywhere" width="18%">
 </p>
 
