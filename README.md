@@ -5,7 +5,7 @@
   <img src="assets/badges/ui.svg" alt="UI: Kotlin / Compose">
 </p>
 
-# Bmax
+# Bmax: Beyond Maximus
 
 A native Android app to run Cactus and Desert Ant mini models on your phone. Ask questions, point the camera at something, dictate anywhere you can type, and let Max tap, scroll and read the screen for you. Every model runs locally: no account, no cloud, nothing leaves the device.
 
