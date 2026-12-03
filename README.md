@@ -55,6 +55,14 @@ Requires **JDK 17**, **Android SDK 37**, **NDK 28.2.13676358** and **CMake**.
 
 The project uses Kotlin 2.3.0, Jetpack Compose, Android Gradle Plugin 8.13.0 and the Desert Ant model libraries (`ai.desertant`). The prebuilt Cactus engine for arm64-v8a ships in `app/src/main/cpp/cactus`. An optional Desert Ant Labs production key can be added as `DAL_API_KEY` in `local.properties`; the app runs without it.
 
+## Star History
+
+<p align="center">
+  <img src="assets/star-history-2026-12.svg" alt="Bmax star history chart" width="600">
+</p>
+
+*Star growth as of December 2026 (snapshot).*
+
 ## Credits
 
 - **Cactus**: on-device inference engine.
